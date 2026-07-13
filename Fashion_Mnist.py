@@ -42,7 +42,7 @@ if upload_image is not None:
 
             #make a prediction using the pretrained model
             result=model.predict(img_array)
-            st.write(str(result))
+
             predicted_class=np.argmax(result)
             prediction=class_names[predicted_class]
 
